@@ -1,0 +1,71 @@
+Welcome to the DHCP_Protocol_Assignment!
+
+## Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer the following questions.
+
+### a) Are DHCP messages sent over UDP or TCP?
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/3e5294b0-acf7-44aa-a42f-134fa5517de1)
+
+From the Above Screenshot, While Analyzing DHCP it is sent over UDP.
+
+### b) Draw a timing datagram illustrating the sequence of the first four-packet Discover/Offer/Request/ACK DHCP exchange between the client and server. For each packet, indicated the source and destination port numbers.
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/59c67f38-756e-4cf8-bc71-61518bba4310)
+
+From the Above Screenshot, We can Analyze the timing datagram in the time column, Analyzing the graph can be seen in Statistics > flow graph.
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/43bb1928-74d4-4400-b8c6-bf8f63cc755e)
+
+From the above Screenshot, for each packet initiated from client to server, the source and destination port numbers are:
+> Source Port: 68 
+
+> Destination Port: 67
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/983d0128-adca-4723-903e-4070b664ea22)
+
+From the above Screenshot, for each packet initiated from server to client, the source and destination port numbers are:
+> Source Port: 67
+
+> Destination Port: 68
+
+### c) What is the link-layer (e.g., Ethernet) address of your host?
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/e4b5b380-6102-4bcf-a716-ec6ee716f85b)
+
+From the Above Screenshot, While Analyzing the Packet sent form server to client, The link-layer address of the host is **00:06:25:da:af:73**                               
+
+### d) What values in the DHCP discover message differentiate this message from the DHCP request message?
+
+### e) What is the value of the Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP messages? What are the values of the 
+Transaction-ID in the second set (Request/ACK) set of DHCP messages? What is the purpose of the Transaction-ID field?
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/8f313d60-a0f1-471a-87ac-5b37e1be7487)
+
+From the Above Screenshot, The Transaction-ID of First DHCP messages are **0x3e5e0ce3** and the values of the Transaction-ID in the second set of DHCP messages are **0x3a5df7d9**. The Purpose of the Transaction-ID field DHCP Protocol is to uniquely identify messages sent from the client to server and vice versa. for example, if DHCP request has been made concurrently we need to identify correctly the flow of DHCP (Discover/Offer/Request/ACK).
+
+### f) A host uses DHCP to obtain an IP address, among other things. But a host’s IP address is not confirmed until the end of the four-message exchange! If the IP address is not set until the end of the four-message exchange, then what values are used in the IP datagrams in the four-message exchange? For each of the four DHCP messages (Discover/Offer/Request/ACK DHCP), indicate the source and destination IP addresses that are carried in the encapsulating IP datagram.
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/8efb6bd5-f70c-4087-a838-f8aebb34b3cf)
+
+From the Above Screenshot, DHCP Discover, DHCP Request Which is sent from the client to server, the client IP address in the IP datagram is **0.0.0.0**.
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/617b8c53-6322-4109-87af-17be3b17c69d)
+
+From the Above Screenshot, DHCP Offer, DHCP ACK Which is sent from the server to client, the client IP address in the IP datagram is **255.255.255.255** Which is Broadcast Address.
+
+### g) What is the IP address of your DHCP server?
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/cada19ad-6deb-490e-af67-8db6df9407ee)
+
+From the Above Screenshot, while analyzing the DHCP OFFER packet which is sent from server to client, The IP Address of the DHCP Server is **192.168.1.1**.
+
+### h) What IP address is the DHCP server offering to your host in the DHCP Offer message? Indicate which DHCP message contains the offered DHCP address.
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/3eb8b96d-13f6-449c-912e-62cc3d045a6f)
+
+From the Above Screenshot, While Analyzing the DHCP Offer sent from server to client, DHCP Offering IP Address to the host is **192.168.1.101**.
+
+### i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so, what is the IP address of the agent?
+
+
+
