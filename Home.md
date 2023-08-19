@@ -67,5 +67,18 @@ From the Above Screenshot, While Analyzing the DHCP Offer sent from server to cl
 
 ### i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so, what is the IP address of the agent?
 
+### j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
 
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/f0d8efa3-dcfb-42ca-a73e-3c3a20b99552)
 
+The subnet mask line in the DHCP offer message denotes in which sub network our client system should be, and the router address is the gateway address for our client system which is used sent and receive packets from other networks.
+
+### k) In the DHCP trace file, the DHCP server offers a specific IP address to the client. In the client’s response to the first server OFFER message, does the client accept this IP address? Where in the client’s RESPONSE is the client’s requested address?
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/36e096bf-653a-4081-a612-50ad246d9925)
+
+The Client does not accept the IP address to the first server OFFER message, and the requested IP address in the DHCP Request message is in the **Option: (50) Requested IP Address (192.168.1.101)**.
+
+### l) Explain the purpose of the lease time. How long is the lease time in your experiment?
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/73657eb2-ace2-403d-8fd4-9ba896d220c0)
