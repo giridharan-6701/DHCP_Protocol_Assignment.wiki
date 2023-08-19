@@ -82,3 +82,15 @@ The Client does not accept the IP address to the first server OFFER message, and
 ### l) Explain the purpose of the lease time. How long is the lease time in your experiment?
 
 ![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/73657eb2-ace2-403d-8fd4-9ba896d220c0)
+
+In DHCP Protocol the lease time is used to manage the IP address of the Client, It will give the duration of the IP address of the Client System which is assigned by DHCP. After the lease time the IP address can be assigned to the other system.
+
+### m) What is the purpose of the DHCP release message? Does the DHCP server issue an acknowledgment of receipt of the client’s DHCP request? What would happen if the client’s DHCP release message is lost?
+
+The purpose of DHCP release message is to inform the DHCP Server that the client system does not require IP Address and other network Configuration. The DHCP server does not issue an acknowledgment of receipt of the client's DHCP request. If the Client's DHCP release message is lost it won't be a serious concern as the System will release its IP configuration after the expiration of the lease time. 
+
+### n) Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the purpose of those ARP packets.
+
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/ade42958-c1d6-46fc-8621-379b1875bbac)
+
+From the Above Screenshot, The ARP packets are sent After Client initiated the DHCP Configuration, ARP packets are sent from Server as a Broadcast Message to all the devices connected to the server, The reason is to check that the Server Offered IP Address to the DHCP initiated Client System already in use or not, if any system already has Server Offered IP Address the Server will assign another IP Address to the DHCP initiated Client System. In ARP Cache of the Server it will contain the list of Devices IP Address associated with their MAC address, in this way server can offer different IP address to the Different Client systems without having conflicts.
