@@ -74,6 +74,8 @@ From the Above Screenshot, While Analyzing the DHCP Offer sent from server to cl
 
 ### i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so, what is the IP address of the agent?
 
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/897cbb69-6b98-4194-9fb9-97805e7ac1c0)
+
 From the Above Screenshot, there is no relay agent between the host and the DHCP Server, we can confirm it by inspecting any packet in the DHCP (Discover/Offer/Request/ACK) the Relay Agent Address is **0.0.0.0**.
 
 ### j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
