@@ -4,7 +4,7 @@ Welcome to the DHCP_Protocol_Assignment!
 
 ### a) Are DHCP messages sent over UDP or TCP?
 
-![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/3e5294b0-acf7-44aa-a42f-134fa5517de1)
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/8fd82525-2ed5-4ea8-8c26-ecbfb73f21ad)
 
 From the Above Screenshot, While Analyzing DHCP it is sent over UDP.
 
@@ -36,6 +36,13 @@ From the Above Screenshot, While Analyzing the Packet sent form server to client
 
 ### d) What values in the DHCP discover message differentiate this message from the DHCP request message?
 
+DHCP Discover Packet
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/1566a8e3-7464-4220-aa54-cd52813260ec)
+
+DHCP Request Packet
+![image](https://github.com/giridharan-6701/DHCP_Protocol_Assignment/assets/94190302/e9e025e5-6f51-4d99-80a1-82983b651542)
+
+
 ### e) What is the value of the Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP messages? What are the values of the 
 Transaction-ID in the second set (Request/ACK) set of DHCP messages? What is the purpose of the Transaction-ID field?
 
@@ -66,6 +73,8 @@ From the Above Screenshot, while analyzing the DHCP OFFER packet which is sent f
 From the Above Screenshot, While Analyzing the DHCP Offer sent from server to client, DHCP Offering IP Address to the host is **192.168.1.101**.
 
 ### i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so, what is the IP address of the agent?
+
+From the Above Screenshot, there is no relay agent between the host and the DHCP Server, we can confirm it by inspecting any packet in the DHCP (Discover/Offer/Request/ACK) the Relay Agent Address is **0.0.0.0**.
 
 ### j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
 
